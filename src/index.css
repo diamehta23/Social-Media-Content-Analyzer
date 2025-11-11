@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background:#f7f8fb; margin:0; padding:20px }
+.container { max-width:900px; margin:0 auto; background:white; padding:20px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.header{display:flex;align-items:center;gap:12px}
+.dropzone{border:2px dashed #cbd5e1;padding:28px;border-radius:8px;text-align:center;cursor:pointer}
+.file-list{margin-top:12px}
+.preview{white-space:pre-wrap;background:#f1f5f9;padding:12px;border-radius:6px;margin-top:12px;max-height:300px;overflow:auto}
+.suggestions{margin-top:12px}
+.badge{display:inline-block;padding:6px 10px;border-radius:16px;background:#eef2ff;margin-right:8px;margin-bottom:8px}
+.loading{font-weight:600;color:#2563eb}
+.error{color:#b91c1c}
